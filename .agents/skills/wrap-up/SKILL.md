@@ -38,11 +38,13 @@ Modules 2 and on have a "## What I found" section at the bottom of prompts.md, w
 - A line that already has a finding from an earlier wrap-up stays as it is, unless the student has changed their mind in this thread. Then replace it.
 - The lines per module:
   - Module 2: Lab A the interviews, Lab B the tickets, Lab C both piles.
+  - Module 3: Lab A the pings, Lab B the pings and the tickets, Lab C one responder.
 
 ## 3. Add to the Working context in AGENTS.md
 
 - Under "## Working context", after everything already there, add three to six short plain lines: what this session figured out about Rook that isn't written there yet and that you'd want to know at the start of the next session. That means findings, which sources mattered, and questions still open.
 - If the section still holds only the placeholder "_You'll fill this in during Module 1._", replace just that placeholder line.
+- Module 3 only: also add the line "The responder I picked: <name>", using the responder the student followed in Lab C. Module 5's brief reads that line, and without it Codex has to stop and ask which responder to use. If the student didn't follow one, say so in the checklist and don't guess. If the line is already there from an earlier wrap-up, leave it.
 - Don't repeat what's already there, don't add headings, and don't paste in whole documents.
 - Never change anything above the "---" line (the session scope block).
 - Rook is fictional. Keep all of this in AGENTS.md: never save it to memory or anywhere outside the course folder.
@@ -61,7 +63,7 @@ A short checklist, then the link:
 
 ✓ Saved your prompts to <module folder>/prompts.md (how many)
 ✓ Wrote what you found in prompts.md (Module 2 on; say which labs have a finding and which are still blank)
-✓ Added what we learned today to AGENTS.md
+✓ Added what we learned today to AGENTS.md (Module 3: and saved the responder you picked)
 ✓ Saved to GitHub: https://github.com/<their username>/codex-for-pms-final
 
 If a step didn't work, mark it ✗ and give the fix in one plain sentence. If saving to GitHub failed, tell them their prompts and notes are safe on this computer and what to do next, per the save routine.
