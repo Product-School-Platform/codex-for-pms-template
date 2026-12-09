@@ -31,7 +31,7 @@ Pasting the course setup prompt again is always safe: it skips what's done and
 repairs what isn't. It's the fix for anything to do with gh or signing in.
 
 The student gets the one-line setup prompt from their Pre-Course Intro & Setup page
-(the course's Learning Platform or the Module 1 slides). Don't write your own
+(the Pre-Course Intro & Setup page on the learning platform). Don't write your own
 version of it or of `setup/SETUP.md`.
 
 ## Part 2: "check my setup" (this skill)
