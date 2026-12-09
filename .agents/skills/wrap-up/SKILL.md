@@ -1,6 +1,6 @@
 ---
 name: wrap-up
-description: Ends a class session in the Codex for PMs course. Use it when the student says "wrap up" (or "wrap up this session", "let's wrap up", "end of session", "we're done for today", "I'm done with this module"). It saves the prompts the student wrote this session into that module's prompts.md, adds what the session figured out to the Working context in AGENTS.md, and saves everything to GitHub. In Modules 2 to 4 it also saves what the student found.
+description: Ends a class session in the Codex for PMs course. Use it when the student says "wrap up" (or "wrap up this session", "let's wrap up", "end of session", "we're done for today", "I'm done with this module"). It saves the prompts the student wrote this session into that module's prompts.md, adds what the session figured out to the Working context in AGENTS.md, and saves everything to GitHub. From Module 2 on it also writes what the student found under "What I found" in the same file.
 ---
 
 # Wrap up
@@ -20,47 +20,24 @@ The module folders are 01-origin-story (Module 1), 02-super-hearing (Module 2), 
 
 ## 2. Save the student's own prompts
 
-- Look back through this thread for the prompts the student wrote themselves. Leave out: the starter prompt each lab gives the whole room (the long, polished prompt the student pasted from a slide or the Zoom chat), "wrap up", "check my setup", "save my work", and short replies such as "yes", "ok" or "go ahead".
-- Module 5 Lab A has no starter prompt. The student writes the first brief prompt themselves, usually a long one that names the Director's request, Meteor Mite or the handover note. Keep it, however polished it looks, unless it starts with one of the lines below.
-- Also leave out any message that is, or starts with, one of the lines below. These are the slide starters and the stuck prompts the whole room is given. Saving them makes the graded prompt library look like the slides. A few words added at the end does not make one of these the student's own prompt.
-  - What can you reach from here?
-  - I just joined Rook Industries as PM for Rook Dispatch.
-  - What's contradictory or missing between the Company section of Rook's wiki
-  - Based on everything you now know about Rook, what should I be worried about
-  - Group these, tell me how many are in each group
-  - Read the four customer interviews in the Research section of Rook's wiki.
-  - Read every support ticket in Rook's database.
-  - Only look at what came in after 12 August.
-  - You've now read both piles.
-  - If I'd only read the interviews
-  - Ask Rook's database for every ping since June.
-  - Compare the support tickets against the pings
-  - Pick one responder from the database who went quiet.
-  - If I'd only asked for the number
-  - Open the folder 00-rook/code/dispatch-routing/.
-  - Ask Rook's database for last session's weekly numbers
-  - Which file has last session's numbers
-  - Find me the part of this code that takes points off somebody
-  - Somebody has been quiet for a month.
-  - If I'd only asked what the code does
-  - The note says this shouldn't just be a setting we flip.
-  - Save the brief exactly as it stands now
-  - Take the brief you just wrote and build me a working prototype
-  - Show me this happening to Meteor Mite
-  - What would you have said if I'd asked you this an hour ago
-  - I want to save a habit as something I can reuse.
-  - Make a skill called review-checklist
-  - Schedule review-checklist to run
-  - Read AGENTS.md and all six prompts.md files in this repo.
+- Look back through this thread for the prompts the student wrote themselves. Leave out: the starter prompt a lab gives the whole room (the long, polished prompt the student pasted from a slide or the Zoom chat), "wrap up", "check my setup", "save my work", and short replies such as "yes", "ok" or "go ahead".
+- Module 5 Lab A has no starter prompt. The student writes the first brief prompt themselves, usually a long one that names the Director's request, Meteor Mite or the handover note. Keep it, however polished it looks.
 - Write them into that module's prompts.md, one per numbered slot (### 1., ### 2., ### 3.), in the order the student typed them, exactly as typed. Don't fix spelling, trim, reword or summarize.
 - If there are more prompts than empty slots, add ### 4., ### 5. and so on.
 - If some slots already hold prompts (from an earlier wrap-up), keep them and add the new ones after them. Never overwrite or delete anything already in the file.
 - Leave the file's header text as it is.
 - If the student wrote no prompts of their own this thread, leave the file alone and say so.
 
-## 2b. Modules 2 to 4: save what the student found
+## 2b. Write what the student found (Modules 2 and on)
 
-If the module's prompts.md has a "## What I found" section, fill in each line from this thread. Use the student's own conclusion in the student's own words where they stated one: the sentence their group agreed on, what the tickets showed, whether the sentence still holds. Leave a line's blank as it is if this thread never reached that conclusion. Never write a finding the student didn't reach, and never name a cause the student didn't find. If some lines already hold text from an earlier wrap-up, keep it and add to it.
+Modules 2 and on have a "## What I found" section at the bottom of prompts.md, with one line per lab, each ending in blanks (___). Module 1 has none: skip this step for Module 1.
+
+- Fill each blank from what the student said, decided and wrote in this thread. Use their words, shortened to fit the line. Never invent a finding or take one from a classmate or from your own reading of the data.
+- Keep each line's label and sentence frame exactly as written (for example "**Lab A, the interviews:** Based on the interviews, the trouble with 4.2 is ..."). Replace only the blanks.
+- If the student didn't do a lab, or didn't reach a finding in it, leave that line with its blanks and tell them which lab it was.
+- A line that already has a finding from an earlier wrap-up stays as it is, unless the student has changed their mind in this thread. Then replace it.
+- The lines per module:
+  - Module 2: Lab A the interviews, Lab B the tickets, Lab C both piles.
 
 ## 3. Add to the Working context in AGENTS.md
 
@@ -83,7 +60,7 @@ Follow the "save my work" routine in the course-setup skill (.agents/skills/cour
 A short checklist, then the link:
 
 ✓ Saved your prompts to <module folder>/prompts.md (how many)
-✓ Saved what you found to the same file (Modules 2 to 4 only)
+✓ Wrote what you found in prompts.md (Module 2 on; say which labs have a finding and which are still blank)
 ✓ Added what we learned today to AGENTS.md
 ✓ Saved to GitHub: https://github.com/<their username>/codex-for-pms-final
 
