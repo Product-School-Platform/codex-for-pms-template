@@ -30,7 +30,7 @@ The module folders are 01-origin-story (Module 1), 02-super-hearing (Module 2), 
 
 ## 2b. Write what the student found (Modules 2 and on)
 
-Modules 2 and on have a "## What I found" section at the bottom of prompts.md, with one line per lab, each ending in blanks (___). Module 1 has none: skip this step for Module 1.
+Modules 2 and on have a "## What I found" section at the bottom of prompts.md, with one line per lab, each ending in blanks (___). Module 1 has none: skip this step for Module 1. If the module's prompts.md has no "## What I found" section, skip this step too.
 
 - Fill each blank from what the student said, decided and wrote in this thread. Use their words, shortened to fit the line. Never invent a finding or take one from a classmate or from your own reading of the data.
 - Keep each line's label and sentence frame exactly as written (for example "**Lab A, the interviews:** Based on the interviews, the trouble with 4.2 is ..."). Replace only the blanks.
