@@ -25,5 +25,6 @@ fictional teaching scenario. It is not a real company.
 
 Each module folder has a `prompts.md` file. That's where your work goes.
 At the end of each class, type wrap up, and Codex saves the prompts you
-wrote yourself into it, updates AGENTS.md, and saves your work to GitHub.
+wrote yourself into it (from Module 2 on, with what you found), updates
+AGENTS.md, and saves your work to GitHub.
 By the end you have a library of your own prompts to look back on.

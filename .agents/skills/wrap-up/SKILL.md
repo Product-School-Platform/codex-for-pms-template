@@ -1,6 +1,6 @@
 ---
 name: wrap-up
-description: Ends a class session in the Codex for PMs course. Use it when the student says "wrap up" (or "wrap up this session", "let's wrap up", "end of session", "we're done for today", "I'm done with this module"). It saves the prompts the student wrote this session into that module's prompts.md, adds what the session figured out to the Working context in AGENTS.md, and saves everything to GitHub.
+description: Ends a class session in the Codex for PMs course. Use it when the student says "wrap up" (or "wrap up this session", "let's wrap up", "end of session", "we're done for today", "I'm done with this module"). It saves the prompts the student wrote this session into that module's prompts.md, adds what the session figured out to the Working context in AGENTS.md, and saves everything to GitHub. In Modules 2 to 4 it also saves what the student found.
 ---
 
 # Wrap up
@@ -58,6 +58,10 @@ The module folders are 01-origin-story (Module 1), 02-super-hearing (Module 2), 
 - Leave the file's header text as it is.
 - If the student wrote no prompts of their own this thread, leave the file alone and say so.
 
+## 2b. Modules 2 to 4: save what the student found
+
+If the module's prompts.md has a "## What I found" section, fill in each line from this thread. Use the student's own conclusion in the student's own words where they stated one: the sentence their group agreed on, what the tickets showed, whether the sentence still holds. Leave a line's blank as it is if this thread never reached that conclusion. Never write a finding the student didn't reach, and never name a cause the student didn't find. If some lines already hold text from an earlier wrap-up, keep it and add to it.
+
 ## 3. Add to the Working context in AGENTS.md
 
 - Under "## Working context", after everything already there, add three to six short plain lines: what this session figured out about Rook that isn't written there yet and that you'd want to know at the start of the next session. That means findings, which sources mattered, and questions still open.
@@ -79,6 +83,7 @@ Follow the "save my work" routine in the course-setup skill (.agents/skills/cour
 A short checklist, then the link:
 
 ✓ Saved your prompts to <module folder>/prompts.md (how many)
+✓ Saved what you found to the same file (Modules 2 to 4 only)
 ✓ Added what we learned today to AGENTS.md
 ✓ Saved to GitHub: https://github.com/<their username>/codex-for-pms-final
 
