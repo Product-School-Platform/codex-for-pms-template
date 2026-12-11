@@ -39,6 +39,7 @@ Modules 2 and on have a "## What I found" section at the bottom of prompts.md, w
 - The lines per module:
   - Module 2: Lab A the interviews, Lab B the tickets, Lab C both piles.
   - Module 3: Lab A the pings, Lab B the pings and the tickets, Lab C one responder.
+  - Module 4: Lab A the code, Lab B Marcus's question, Lab C how the code scores responders.
 
 ## 3. Add to the Working context in AGENTS.md
 
