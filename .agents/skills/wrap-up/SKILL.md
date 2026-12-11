@@ -29,9 +29,9 @@ The module folders are 01-origin-story (Module 1), 02-super-hearing (Module 2), 
 - Leave the file's header text as it is.
 - If the student wrote no prompts of their own this thread, leave the file alone and say so.
 
-## 2b. Write what the student found (Modules 2 and on)
+## 3. Write what the student found (Modules 2 to 6)
 
-Modules 2 and on have a "## What I found" section at the bottom of prompts.md, with one line per lab, each ending in blanks (___). Module 1 has none: skip this step for Module 1. If the module's prompts.md has no "## What I found" section, skip this step too.
+Modules 2 to 6 have a "## What I found" section at the bottom of prompts.md, with one line per lab, each ending in blanks (___). Module 1 has none: skip this step for Module 1. If the module's prompts.md has no "## What I found" section, skip this step too.
 
 - Fill each blank from what the student said, decided and wrote in this thread. Use their words, shortened to fit the line. Never invent a finding or take one from a classmate or from your own reading of the data.
 - Keep each line's label and sentence frame exactly as written (for example "**Lab A, the interviews:** Based on the interviews, the trouble with 4.2 is ..."). Replace only the blanks.
@@ -44,7 +44,7 @@ Modules 2 and on have a "## What I found" section at the bottom of prompts.md, w
   - Module 5: Lab A, the brief.
   - Module 6: Lab A the skill, Lab B the schedule.
 
-## 3. Add to the Working context in AGENTS.md
+## 4. Add to the Working context in AGENTS.md
 
 - Under "## Working context", after everything already there, add three to six short plain lines: what this session figured out about Rook that isn't written there yet and that you'd want to know at the start of the next session. That means findings, which sources mattered, and questions still open.
 - If the section still holds only the placeholder "_You'll fill this in during Module 1._", replace just that placeholder line.
@@ -53,18 +53,18 @@ Modules 2 and on have a "## What I found" section at the bottom of prompts.md, w
 - Never change anything above the "---" line (the session scope block).
 - Rook is fictional. Keep all of this in AGENTS.md: never save it to memory or anywhere outside the course folder.
 
-## 4. Module 5 and Module 6: check the files the student built
+## 5. Module 5 and Module 6: check the files the student built
 
-The student saved these with the typed prompts on the lab slides. You don't write them: you check that they're there and that the save in step 5 picks them up. If one is missing, tell the student which one. Don't recreate it.
+The student saved these with the typed prompts on the lab slides. You don't write them: you check that they're there and that the save in step 6 picks them up. If one is missing, tell the student which one. Don't recreate it.
 
 - Module 5: 05-super-speed/brief.md and 05-super-speed/prototype.html.
 - Module 6: .agents/skills/review-checklist/SKILL.md (the skill), 06-sidekicks/monday-run.md (the report from running it on the briefs) and final-presentation.html (at the top of the course folder). If monday-run.md is missing, the student may not have run the skill yet: say so in one plain sentence.
 
-## 5. Save to GitHub
+## 6. Save to GitHub
 
-Follow the "save my work" routine in the course-setup skill (.agents/skills/course-setup/SKILL.md and its references/saving-work.md), with a short message such as "Module 2 wrap-up". The save commits everything in the folder, so the files from step 4 go with it: in Module 5 the whole 05-super-speed folder, in Module 6 the skill, monday-run.md and final-presentation.html next to prompts.md. Run its scripts exactly as that skill's "How to run the scripts" says, and handle every problem exactly the way that routine says.
+Follow the "save my work" routine in the course-setup skill (.agents/skills/course-setup/SKILL.md and its references/saving-work.md), with a short message such as "Module 2 wrap-up". The save commits everything in the folder, so the files from step 5 go with it: in Module 5 the whole 05-super-speed folder, in Module 6 the skill, monday-run.md and final-presentation.html next to prompts.md. Run its scripts exactly as that skill's "How to run the scripts" says, and handle every problem exactly the way that routine says.
 
-## 6. Tell the student
+## 7. Tell the student
 
 A short checklist, then the link:
 
