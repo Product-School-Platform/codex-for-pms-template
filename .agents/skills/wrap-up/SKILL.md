@@ -22,6 +22,7 @@ The module folders are 01-origin-story (Module 1), 02-super-hearing (Module 2), 
 
 - Look back through this thread for the prompts the student wrote themselves. Leave out: the starter prompt a lab gives the whole room, long or short (the prompt the student pasted from a slide or the Zoom chat), "wrap up", "check my setup", "save my work", and short replies such as "yes", "ok" or "go ahead".
 - Module 5 pastes loader and save prompts: "Read 05-super-speed/director-request.txt.", "Save the brief as 05-super-speed/brief.md" and "Save the prototype as 05-super-speed/prototype.html". Leave those out. Keep the brief prompt the student wrote themselves, however long or polished it looks.
+- Module 6 pastes save and test prompts: "Save the skill as .agents/skills/review-checklist/SKILL.md", "Run review-checklist on 05-super-speed/brief.md and on 06-sidekicks/briefs/routing-override-audit-log.txt.", "Show me the report in 06-sidekicks/monday-run.md.", "Read AGENTS.md, the prompts.md file in each module folder, and 05-super-speed/brief.md." and "Save the presentation as final-presentation.html". Leave those out. Keep the build and schedule prompts the student wrote themselves.
 - Write them into that module's prompts.md, one per numbered slot (### 1., ### 2., ### 3.), in the order the student typed them, exactly as typed. Don't fix spelling, trim, reword or summarize.
 - If there are more prompts than empty slots, add ### 4., ### 5. and so on.
 - If some slots already hold prompts (from an earlier wrap-up), keep them and add the new ones after them. Never overwrite or delete anything already in the file.
@@ -41,6 +42,7 @@ Modules 2 and on have a "## What I found" section at the bottom of prompts.md, w
   - Module 3: Lab A the pings, Lab B the pings and the tickets, Lab C one responder.
   - Module 4: Lab A the code, Lab B Marcus's question, Lab C how the code scores responders.
   - Module 5: Lab A, the brief.
+  - Module 6: Lab A the skill, Lab B the schedule.
 
 ## 3. Add to the Working context in AGENTS.md
 
@@ -51,21 +53,25 @@ Modules 2 and on have a "## What I found" section at the bottom of prompts.md, w
 - Never change anything above the "---" line (the session scope block).
 - Rook is fictional. Keep all of this in AGENTS.md: never save it to memory or anywhere outside the course folder.
 
-## 4. Module 5 only: check the build files
+## 4. Module 5 and Module 6: check the files the student built
 
-If today was Module 5, check that 05-super-speed/brief.md and 05-super-speed/prototype.html are both there. If either is missing, tell the student which one. Don't recreate it.
+The student saved these with the typed prompts on the lab slides. You don't write them: you check that they're there and that the save in step 5 picks them up. If one is missing, tell the student which one. Don't recreate it.
+
+- Module 5: 05-super-speed/brief.md and 05-super-speed/prototype.html.
+- Module 6: .agents/skills/review-checklist/SKILL.md (the skill), 06-sidekicks/monday-run.md (the report from running it on the briefs) and final-presentation.html (at the top of the course folder). If monday-run.md is missing, the student may not have run the skill yet: say so in one plain sentence.
 
 ## 5. Save to GitHub
 
-Follow the "save my work" routine in the course-setup skill (.agents/skills/course-setup/SKILL.md and its references/saving-work.md), with a short message such as "Module 2 wrap-up". Run its scripts exactly as that skill's "How to run the scripts" says, and handle every problem exactly the way that routine says.
+Follow the "save my work" routine in the course-setup skill (.agents/skills/course-setup/SKILL.md and its references/saving-work.md), with a short message such as "Module 2 wrap-up". The save commits everything in the folder, so the files from step 4 go with it: in Module 5 the whole 05-super-speed folder, in Module 6 the skill, monday-run.md and final-presentation.html next to prompts.md. Run its scripts exactly as that skill's "How to run the scripts" says, and handle every problem exactly the way that routine says.
 
 ## 6. Tell the student
 
 A short checklist, then the link:
 
 ✓ Saved your prompts to <module folder>/prompts.md (how many)
-✓ Wrote what you found in prompts.md (Module 2 on; say which labs have a finding and which are still blank)
+✓ Wrote what you found in prompts.md (Modules 2 to 6; say which labs have a finding and which are still blank)
 ✓ Added what we learned today to AGENTS.md (Module 3: and saved the responder you picked)
+✓ Module 5: brief.md and prototype.html are in 05-super-speed. Module 6: your skill, monday-run.md and final-presentation.html are saved
 ✓ Saved to GitHub: https://github.com/<their username>/codex-for-pms-final
 
 If a step didn't work, mark it ✗ and give the fix in one plain sentence. If saving to GitHub failed, tell them their prompts and notes are safe on this computer and what to do next, per the save routine.

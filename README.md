@@ -27,4 +27,12 @@ Each module folder has a `prompts.md` file. That's where your work goes.
 At the end of each class, type wrap up, and Codex saves the prompts you
 wrote yourself into it (from Module 2 on, with what you found), updates
 AGENTS.md, and saves your work to GitHub.
-By the end you have a library of your own prompts to look back on.
+By the end you have a library of your own prompts and findings to look back on.
+
+Two modules save more:
+
+- **Module 5** also saves your brief (`brief.md`) and your prototype
+  (`prototype.html`) in `05-super-speed`.
+- **Module 6** also saves your skill (in `.agents/skills/review-checklist/`),
+  the report from running it on the briefs (`monday-run.md`) and your final
+  presentation (`final-presentation.html`).
