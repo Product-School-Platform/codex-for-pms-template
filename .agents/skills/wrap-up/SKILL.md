@@ -13,7 +13,7 @@ The module folders are 01-origin-story (Module 1), 02-super-hearing (Module 2), 
 
 - Use this thread: the module the student's work and questions were about.
 - Database ping work is Module 3, folder 03-rewind. That is weekly ping numbers, responder-week rows, acceptance before and after 12 August, and SQL against Rook's database. File that work in 03-rewind even when 04-x-ray-vision/prompts.md describes those numbers as last session.
-- The dispatch-routing code is Module 4, folder 04-x-ray-vision. That is offer.py, availability.py, config.py, history.py, the ranking weights, and the 60 second timeout. File that work in 04-x-ray-vision.
+- The dispatch-routing code is Module 4, folder 04-x-ray-vision. That is offer.py, availability.py, config.py, history.py, the ranking weights, and the timeout. File that work in 04-x-ray-vision.
 - If this thread both queried the ping database and opened the routing code, do not guess. Ask one short question: "Which module was today, 1 to 6?"
 - If the thread doesn't make it clear, use the first module folder whose prompts.md still has an empty numbered slot.
 - If you still can't tell, ask one short question: "Which module was today, 1 to 6?"
