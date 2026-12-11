@@ -72,7 +72,7 @@ says "could not read Username" or "Authentication failed".
 **Missing or signed out.** Tell the student, "Your GitHub sign-in needs a
 refresh. In the ChatGPT app, with Codex selected, start a new thread on any
 other folder (Documents is fine), paste the course setup prompt again (the
-one-line prompt from your pre-class materials), and approve each step when
+one-line prompt on your Pre-Course Intro & Setup page), and approve each step when
 Codex asks. It only redoes what's missing. Then come back to this folder and
 type: check my setup." Don't sign them in yourself, and never ask for a
 password or token.
@@ -147,8 +147,7 @@ Fix: "This thread is open on the wrong folder. In the ChatGPT app, with Codex
 selected, open <home folder>/codex-for-pms-final, start a new thread there,
 and type: check my setup." Write the path the way their computer shows paths.
 If `codex-for-pms-final` doesn't exist in their home folder, they need to
-paste the course setup prompt (the one-line prompt from their pre-class
-materials; see first-time-setup.md).
+paste the course setup prompt (the one-line prompt on their Pre-Course Intro & Setup page; see first-time-setup.md).
 
 If they have work in the wrong folder (for example, from an old unzipped
 copy) and the course folder exists, copy it in for them. Do this from a
@@ -180,7 +179,7 @@ GitHub from here.
 Fix: "This folder is linked to the course template instead of your own
 GitHub repo. In the ChatGPT app, with Codex selected, start a new thread on
 any other folder (your Documents folder is fine), paste the course setup
-prompt (the one-line prompt from your pre-class materials), and approve each
+prompt (the one-line prompt on your Pre-Course Intro & Setup page), and approve each
 step when Codex asks. It will set the old folder aside as
 codex-for-pms-final-old and give you a fresh one linked to your repo."
 
@@ -212,7 +211,7 @@ git says "Repository not found".
    merges anything already on GitHub.
 3. It doesn't exist, or they signed in with a different account than the one
    they meant to use: the course setup prompt fixes both. Tell them to paste
-   it again (the one-line prompt from their pre-class materials) in a new
+   it again (the one-line prompt on their Pre-Course Intro & Setup page) in a new
    thread on another folder.
 
 ## Repo created before the connectors

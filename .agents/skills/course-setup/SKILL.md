@@ -106,7 +106,7 @@ Run `checkup.sh`. It answers the first three:
    `linked-to-template` → "Linked to the course template"; `not-linked`,
    `linked-elsewhere`, `someone-elses-repo` → "Linked to the wrong repo";
    `git-missing` → paste the course setup prompt again (the one-line prompt
-   from their pre-class materials).
+   from their Pre-Course Intro & Setup page).
 2. **Your repo is Public** — `CHECK_PUBLIC=pass`. If `fail:private`, say:
    "Your repo on GitHub is set to Private, so your instructor can't see your
    work. Can I switch it back to Public?" On yes, run `checkup.sh make-public`.
@@ -114,7 +114,7 @@ Run `checkup.sh`. It answers the first three:
    `fail:cannot-check`, check 1 or 3 failed; fix that first.
 3. **Signed in to GitHub** — `CHECK2=pass`. If `gh-missing` or
    `not-signed-in`, the fix is: paste the course setup prompt again (the
-   one-line prompt from their pre-class materials; troubleshooting,
+   one-line prompt on their Pre-Course Intro & Setup page; troubleshooting,
    "GitHub tool missing or not signed in"). If `git-not-connected`, the
    student is signed in but this folder's git isn't using that sign-in: use
    the repair in troubleshooting, "Signed in, but git isn't using the

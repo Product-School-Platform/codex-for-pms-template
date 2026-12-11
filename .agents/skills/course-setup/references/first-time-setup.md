@@ -5,7 +5,7 @@ Setup happens once, before Module 1, in two parts.
 ## Part 1: the setup prompt (already done if this skill is running)
 
 The student pastes the course setup prompt (the one-line prompt from their
-pre-class materials) into a Codex thread in the ChatGPT app. Codex downloads
+Pre-Course Intro & Setup page) into a Codex thread in the ChatGPT app. Codex downloads
 the setup steps from `setup/SETUP.md` (setup v2.0) and follows them. Most
 steps go online or write outside the thread's folder, so Codex asks the
 student's permission for each; the student approves.
@@ -30,8 +30,8 @@ student's permission for each; the student approves.
 Pasting the course setup prompt again is always safe: it skips what's done and
 repairs what isn't. It's the fix for anything to do with gh or signing in.
 
-The student gets the one-line setup prompt from their pre-class materials
-(the course's Learning Platform or the Module 1 slides). Don't write your own
+The student gets the one-line setup prompt from their Pre-Course Intro & Setup page
+(the Pre-Course Intro & Setup page on the learning platform). Don't write your own
 version of it or of `setup/SETUP.md`.
 
 ## Part 2: "check my setup" (this skill)
@@ -52,5 +52,5 @@ If there's no `~/.codex-for-pms/gh`, no sign-in, and this folder isn't linked
 to their own repo, tell them: "It looks like setup hasn't run on this computer
 yet. In the ChatGPT app, with Codex selected, start a new thread on any folder
 (Documents is fine), paste the course setup prompt (the one-line prompt from
-your pre-class materials), and approve each step when Codex asks. Then come
+your Pre-Course Intro & Setup page), and approve each step when Codex asks. Then come
 back to this folder and type: check my setup."
